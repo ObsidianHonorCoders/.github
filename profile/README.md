@@ -35,8 +35,8 @@ We treat code like a high-performance engine. Here is our Manifesto
 
 | Repository | Stars | Last Updated | Description |
 |:-----------|:------------|:------|:-------------|
-| [.github](https://github.com/ObsidianHonorCoders/.github) | 2 ⭐ | 2026-11-12 | We forge software with the precision of ancient obsidian and the high-revving performance of an overhead cam engine. We don't just ship code; we build machines. |
 | [obsidian_corvids](https://github.com/ObsidianHonorCoders/obsidian_corvids) | 1 ⭐ | 2026-10-23 | A local, Python-based multi-agent executive copilot built with Streamlit and Ollama, featuring dynamic tool-routing for CFO, CISO, CMO, and COO data domains. |
+| [.github](https://github.com/ObsidianHonorCoders/.github) | 2 ⭐ | 2026-11-12 | We forge software with the precision of ancient obsidian and the high-revving performance of an overhead cam engine. We don't just ship code; we build machines. |
 | [arithmet-ohc](https://github.com/ObsidianHonorCoders/arithmet-ohc) | 0 ⭐ | 2026-09-15 | The official OHC playground for competitive, high-precision arithmetic bot tournaments. |
 | [inheritance-chess](https://github.com/ObsidianHonorCoders/inheritance-chess) | 2 ⭐ | 2026-11-06 | C++ chess engine featuring a polymorphic architecture through class inheritance. |
 | [optinspect-cpp-industrial-vision](https://github.com/ObsidianHonorCoders/optinspect-cpp-industrial-vision) | 0 ⭐ | 2026-11-16 | No description |
